@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  The layout the XML-mode scenarios (and examples/HelloXml) load. It is deliberately small
+  and self-contained: it names the controls the scenarios look up, and it uses only global
+  theme classes, so it does not depend on the current platform theme folder.
+
+  tests/GuiHarness/src/duijava/ScenariosXml.java carries the same document as an inline
+  fallback, so the scenario runs even when this file cannot be found (DUIJAVA_GUI_RESOURCES
+  points here).
+-->
+<Window size="640,480" min_size="320,240" show_caption_title="true"
+        caption="0,0,0,32" use_system_caption="false" shadow_type="system_default">
+    <VBox bkcolor="bk_wnd_darkcolor" padding="12,12,12,12">
+        <Label name="hello_label" text="Hello, dui (XML)!" height="32" text_align="vcenter"/>
+        <Button name="hello_btn" class="btn_global_blue_80x30" text="Click Me"
+                width="120" height="32" margin="0,10,0,0"/>
+        <HBox name="xml_row" height="40" margin="0,10,0,0">
+            <Label name="row_label" text="row label" width="120" height="32" text_align="vcenter"/>
+            <Button name="row_button" text="row button" width="120" height="32"/>
+        </HBox>
+    </VBox>
+</Window>
