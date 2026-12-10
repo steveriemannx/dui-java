@@ -8,3 +8,6 @@ artifacts/
 
 # Java class outputs
 *.class
+
+# macOS AppleDouble metadata (written when a tar/zip from macOS is extracted)
+._*
