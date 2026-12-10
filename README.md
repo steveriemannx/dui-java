@@ -85,6 +85,15 @@ check.addSelectHandler(args -> { System.out.println("selected"); return true; })
 check.sendEvent("select");        // drive it programmatically, no mouse needed
 ```
 
+## Screenshots
+
+Running on FreeBSD 15.1 with the PolluxOS Wayland desktop (built there with JDK 25,
+`DUI_JAVA_PLATFORM=freebsd-wayland`):
+
+![The Hello example](docs/screenshots/polluxos-hello.png)
+
+![The Controls example](docs/screenshots/polluxos-controls.png)
+
 ## Build
 
 Java 22 or newer is required (FFM is final from 22), plus a C++20 toolchain and CMake. dui
