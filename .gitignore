@@ -1,0 +1,10 @@
+# Build outputs
+build/
+artifacts/
+.dui-prefix/
+
+# macOS noise
+.DS_Store
+
+# Java class outputs
+*.class

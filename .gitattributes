@@ -1,0 +1,6 @@
+# Normalize text files to LF; there are no binary assets in this repository.
+* text=auto eol=lf
+
+# Machine-generated bindings: keep them in the tree, out of language stats.
+native/gen/**             linguist-generated=true
+src/main/java/duijava/generated/** linguist-generated=true
