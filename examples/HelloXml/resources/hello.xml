@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  The whole layout of the HelloXml example. It is read by the sample window's GetSkinFile
+  override, so the C# side only names the file; every control below is created by dui's
+  WindowBuilder exactly as it would be for native dui code.
+
+  The two named controls (hello_label, hello_btn) are what the example looks up from
+  OnInitWindow to attach its C# click handler.
+-->
+<Window size="640,480" min_size="320,240" show_caption_title="true"
+        caption="0,0,0,32" use_system_caption="false" shadow_type="system_default">
+    <VBox bkcolor="bk_wnd_darkcolor" padding="12,12,12,12">
+        <Label name="hello_label" text="Hello, dui!" width="stretch" height="48"
+               text_align="hcenter,vcenter"/>
+        <Button name="hello_btn" class="btn_global_blue_80x30" text="Click Me"
+                width="120" height="32" halign="center" margin="0,12,0,0"/>
+    </VBox>
+</Window>
